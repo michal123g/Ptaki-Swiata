@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Świat Ptaków</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff;
+    color: #333;
+}
+
+header {
+    background: linear-gradient(135deg, #4da6ff, #66cc99);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+nav {
+    background: #2c3e50;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #66cc99;
+}
+
+section {
+    padding: 50px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+footer {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🐦 Świat Ptaków</h1>
+    <p>Poznaj fascynujący świat skrzydlatych stworzeń</p>
+</header>
+
+<nav>
+    <a href="#gatunki">Gatunki</a>
+    <a href="#ciekawostki">Ciekawostki</a>
+    <a href="#kontakt">Kontakt</a>
+</nav>
+
+<section id="gatunki">
+    <h2>Popularne Gatunki</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Orzeł</h3>
+            <p>Symbol siły i wolności. Orły mają doskonały wzrok i potrafią szybować na dużych wysokościach.</p>
+        </div>
+
+        <div class="card">
+            <h3>Papuga</h3>
+            <p>Znana z kolorowego upierzenia i zdolności naśladowania ludzkiej mowy.</p>
+        </div>
+
+        <div class="card">
+            <h3>Sowa</h3>
+            <p>Nocny łowca z wyjątkowym słuchem i wzrokiem przystosowanym do ciemności.</p>
+        </div>
+    </div>
+</section>
+
+<section id="ciekawostki">
+    <h2>Ciekawostki</h2>
+    <ul>
+        <li>Niektóre ptaki potrafią pokonywać tysiące kilometrów podczas migracji.</li>
+        <li>Koliber to jedyny ptak, który potrafi latać do tyłu.</li>
+        <li>Pingwiny nie latają, ale świetnie pływają.</li>
+    </ul>
+</section>
+
+<section id="kontakt">
+    <h2>Kontakt</h2>
+    <p>Masz pytania o ptaki? Napisz do nas: kontakt@swiatptakow.pl</p>
+</section>
+
+<footer>
+    © 2026 Świat Ptaków | Strona stworzona na GitHub Pages
+</footer>
+
+</body>
+</html>
